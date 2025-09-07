@@ -1,0 +1,11 @@
+{
+    "target": "hackthissite.com",
+    "services": [
+        {
+            "port": "80",
+            "service": "http-proxy",
+            "version": "HAProxy http proxy 2.0.0 or later",
+            "cves": []
+        }
+    ]
+}

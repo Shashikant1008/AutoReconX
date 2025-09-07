@@ -1,0 +1,11 @@
+{
+    "target": "scanme.nmap.org",
+    "services": [
+        {
+            "port": "22",
+            "service": "ssh",
+            "version": "OpenSSH 6.6.1p1 Ubuntu 2ubuntu2.13 (Ubuntu Linux; protocol 2.0)",
+            "cves": []
+        }
+    ]
+}

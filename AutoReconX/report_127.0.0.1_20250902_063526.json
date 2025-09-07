@@ -1,0 +1,13 @@
+{
+    "target": "127.0.0.1",
+    "services": [
+        {
+            "port": "42000",
+            "service": "unknown",
+            "version": "",
+            "cves": [
+                "None"
+            ]
+        }
+    ]
+}

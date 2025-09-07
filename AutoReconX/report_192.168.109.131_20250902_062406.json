@@ -1,0 +1,82 @@
+[
+    {
+        "port": 21,
+        "name": "ftp",
+        "product": "vsftpd",
+        "version": "2.3.4",
+        "service": "vsftpd 2.3.4",
+        "cves": []
+    },
+    {
+        "port": 22,
+        "name": "ssh",
+        "product": "OpenSSH",
+        "version": "4.7p1 Debian 8ubuntu1",
+        "service": "OpenSSH 4.7p1 Debian 8ubuntu1",
+        "cves": []
+    },
+    {
+        "port": 23,
+        "name": "telnet",
+        "product": "Linux telnetd",
+        "version": "",
+        "service": "Linux telnetd",
+        "cves": []
+    },
+    {
+        "port": 25,
+        "name": "smtp",
+        "product": "Postfix smtpd",
+        "version": "",
+        "service": "Postfix smtpd",
+        "cves": []
+    },
+    {
+        "port": 80,
+        "name": "http",
+        "product": "Apache httpd",
+        "version": "2.2.8",
+        "service": "Apache httpd 2.2.8",
+        "cves": []
+    },
+    {
+        "port": 111,
+        "name": "rpcbind",
+        "product": "",
+        "version": "2",
+        "service": "2",
+        "cves": []
+    },
+    {
+        "port": 139,
+        "name": "netbios-ssn",
+        "product": "Samba smbd",
+        "version": "3.X - 4.X",
+        "service": "Samba smbd 3.X - 4.X",
+        "cves": []
+    },
+    {
+        "port": 445,
+        "name": "netbios-ssn",
+        "product": "Samba smbd",
+        "version": "3.0.20-Debian",
+        "service": "Samba smbd 3.0.20-Debian",
+        "cves": []
+    },
+    {
+        "port": 512,
+        "name": "exec",
+        "product": "netkit-rsh rexecd",
+        "version": "",
+        "service": "netkit-rsh rexecd",
+        "cves": []
+    },
+    {
+        "port": 513,
+        "name": "login",
+        "product": "OpenBSD or Solaris rlogind",
+        "version": "",
+        "service": "OpenBSD or Solaris rlogind",
+        "cves": []
+    }
+]

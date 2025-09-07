@@ -1,0 +1,29 @@
+{
+    "target": "hackthissite.com",
+    "services": [
+        {
+            "port": "21",
+            "service": "tcpwrapped",
+            "version": "",
+            "cves": []
+        },
+        {
+            "port": "80",
+            "service": "tcpwrapped",
+            "version": "",
+            "cves": []
+        },
+        {
+            "port": "443",
+            "service": "tcpwrapped",
+            "version": "",
+            "cves": []
+        },
+        {
+            "port": "554",
+            "service": "tcpwrapped",
+            "version": "",
+            "cves": []
+        }
+    ]
+}

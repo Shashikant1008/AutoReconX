@@ -1,0 +1,143 @@
+{
+    "target": "192.168.109.131",
+    "services": [
+        {
+            "port": "21",
+            "service": "ftp",
+            "version": "vsftpd 2.3.4",
+            "cves": []
+        },
+        {
+            "port": "22",
+            "service": "ssh",
+            "version": "OpenSSH 4.7p1 Debian 8ubuntu1 (protocol 2.0)",
+            "cves": []
+        },
+        {
+            "port": "23",
+            "service": "telnet",
+            "version": "Linux telnetd",
+            "cves": []
+        },
+        {
+            "port": "25",
+            "service": "smtp",
+            "version": "Postfix smtpd",
+            "cves": []
+        },
+        {
+            "port": "53",
+            "service": "domain",
+            "version": "ISC BIND 9.4.2",
+            "cves": []
+        },
+        {
+            "port": "80",
+            "service": "http",
+            "version": "Apache httpd 2.2.8 ((Ubuntu) DAV/2)",
+            "cves": []
+        },
+        {
+            "port": "111",
+            "service": "rpcbind",
+            "version": "2 (RPC #100000)",
+            "cves": []
+        },
+        {
+            "port": "139",
+            "service": "netbios-ssn",
+            "version": "Samba smbd 3.X - 4.X (workgroup: WORKGROUP)",
+            "cves": []
+        },
+        {
+            "port": "445",
+            "service": "netbios-ssn",
+            "version": "Samba smbd 3.X - 4.X (workgroup: WORKGROUP)",
+            "cves": []
+        },
+        {
+            "port": "512",
+            "service": "exec",
+            "version": "netkit-rsh rexecd",
+            "cves": []
+        },
+        {
+            "port": "513",
+            "service": "login",
+            "version": "OpenBSD or Solaris rlogind",
+            "cves": []
+        },
+        {
+            "port": "514",
+            "service": "tcpwrapped",
+            "version": "",
+            "cves": []
+        },
+        {
+            "port": "1099",
+            "service": "java-rmi",
+            "version": "GNU Classpath grmiregistry",
+            "cves": []
+        },
+        {
+            "port": "1524",
+            "service": "bindshell",
+            "version": "Metasploitable root shell",
+            "cves": []
+        },
+        {
+            "port": "2049",
+            "service": "nfs",
+            "version": "2-4 (RPC #100003)",
+            "cves": []
+        },
+        {
+            "port": "2121",
+            "service": "ftp",
+            "version": "ProFTPD 1.3.1",
+            "cves": []
+        },
+        {
+            "port": "3306",
+            "service": "mysql",
+            "version": "MySQL 5.0.51a-3ubuntu5",
+            "cves": []
+        },
+        {
+            "port": "5432",
+            "service": "postgresql",
+            "version": "PostgreSQL DB 8.3.0 - 8.3.7",
+            "cves": []
+        },
+        {
+            "port": "5900",
+            "service": "vnc",
+            "version": "VNC (protocol 3.3)",
+            "cves": []
+        },
+        {
+            "port": "6000",
+            "service": "X11",
+            "version": "(access denied)",
+            "cves": []
+        },
+        {
+            "port": "6667",
+            "service": "irc",
+            "version": "UnrealIRCd",
+            "cves": []
+        },
+        {
+            "port": "8009",
+            "service": "ajp13",
+            "version": "Apache Jserv (Protocol v1.3)",
+            "cves": []
+        },
+        {
+            "port": "8180",
+            "service": "http",
+            "version": "Apache Tomcat/Coyote JSP engine 1.1",
+            "cves": []
+        }
+    ]
+}

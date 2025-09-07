@@ -1,0 +1,30 @@
+{
+    "target": "hackthissite.com",
+    "services": [
+        {
+            "port": "21",
+            "service": "ftp?",
+            "version": "",
+            "cves": []
+        },
+        {
+            "port": "80",
+            "service": "http-proxy",
+            "version": "HAProxy http proxy 2.0.0 or later",
+            "cves": []
+        },
+        {
+            "port": "443",
+            "service": "http",
+            "version": "Unknown",
+            "cves": [],
+            "extra": "Unknown"
+        },
+        {
+            "port": "554",
+            "service": "rtsp?",
+            "version": "",
+            "cves": []
+        }
+    ]
+}
